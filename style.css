@@ -1,0 +1,67 @@
+header{
+    height: 82px;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 50px;
+    align-items: center;
+}
+
+.logo img{
+    width: 66px;
+    height: 56px;
+}
+
+.p{
+    height: 10px;
+    width: 10px;
+}
+.right{
+    display: flex;
+    color: white;
+    gap: 50px;
+    align-items: center;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    background-color: #222222;
+    color: white;
+}
+
+main{
+    height: 90vh;
+    /* background-image: url("https://4kwallpapers.com/images/wallpapers/pubg-mobile-2560x1440-19041.jpg"); */
+    background-image: url("rasmlar/fon.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.main-news{
+    height: 90vh;
+    /* background-image: url("https://4kwallpapers.com/images/wallpapers/pubg-mobile-2560x1440-19041.jpg"); */
+    background-image: url("rasmlar/fon-news.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.main-community{
+    height: 90vh;
+    /* background-image: url("https://4kwallpapers.com/images/wallpapers/pubg-mobile-2560x1440-19041.jpg"); */
+    background-image: url("rasmlar/fon-news.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.main-support{
+    height: 90vh;
+    /* background-image: url("https://4kwallpapers.com/images/wallpapers/pubg-mobile-2560x1440-19041.jpg"); */
+    background-image: url("rasmlar/fon-news.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.text{
+    margin: auto;
+    align-items: center;
+}
